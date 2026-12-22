@@ -74,8 +74,8 @@ function loadPart(p,play){
   document.querySelectorAll('#parts button').forEach(b=>b.classList.remove('on'));
   $('part'+p).classList.add('on');
   $('play').textContent='▶ 再生';
-  $('qpdf').href=REL+tag()+'_Question.pdf';
-  $('epdf').href=REL+tag()+'_Explanation.pdf';
+  $('qpdf').href='pdf/'+tag()+'_Question.pdf';
+  $('epdf').href='pdf/'+tag()+'_Explanation.pdf';
   $('zip').href=REL+tag()+'.zip';
   const ch=$('chapters');ch.innerHTML='';
   for(const c of ALL[set].parts[p].chapters){
