@@ -1,6 +1,6 @@
 {
-  "name": "英検1級リスニング模試 S1",
-  "short_name": "英検1級S1",
+  "name": "英検1級・リスニング(S1)",
+  "short_name": "英検1級リスニング",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#fdc1c8",
